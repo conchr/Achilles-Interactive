@@ -1,0 +1,8 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.history/
+.vscode/
+
+# Temporary files
+*.tmp
